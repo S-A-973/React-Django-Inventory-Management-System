@@ -1,0 +1,74 @@
+.login-wrapper {
+  background-color: #F4F6F4;
+  color: #3A423E;
+}
+
+.login-card {
+  background-color: #ffffff;
+  border: 1px solid #DDE1DC;
+  border-radius: 12px;
+  padding: 32px 28px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+}
+
+.brand-badge {
+  background-color: #E8F5EE;
+  color: #198754;
+  font-weight: 700;
+  font-size: 3em;
+  letter-spacing: 1px;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.login-title {
+  font-weight: 600;
+  color: #3A423E;
+}
+
+.login-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #3A423E;
+}
+
+.login-input {
+  border: 1px solid #DDE1DC;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 14px;
+  color: #3A423E;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.login-input:focus {
+  border-color: #198754;
+  box-shadow: 0 0 0 3px rgba(25, 135, 84, 0.12);
+}
+
+.login-btn {
+  background-color: #198754;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  transition: background-color 0.15s ease;
+}
+
+.login-btn:hover {
+  background-color: #157347;
+  color: #ffffff;
+}
+
+.signup-link {
+  font-size: 14px;
+  color: #198754;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.signup-link:hover {
+  text-decoration: underline;
+  color: #157347;
+}
